@@ -1,7 +1,7 @@
 # POSN Informatics Olympiad Camp 1, 2025
 A collection of practice problems from POSN Camp 1, 2025: each folder holds the problem statement (PDF), a C++ solution and a Thai editorial that explains the idea step by step.
 
-**My role:** Assistant Instructor. Mentored students and created practice problems
+**My role:** Assistant Instructor. Mentored students and created practice problems.
 
 ## Context
 ผู้เข้าค่ายเป็นนักเรียนมัธยมที่เพิ่งเริ่มเรียนการแข่งขันโปรแกรมมิ่ง ยังไม่ได้เรียน Big-O เฉลยจึงอธิบายความเร็วด้วยคำพูดและจำนวนขั้นโดยประมาณ (ยกเว้นอัลกอริทึมพื้นฐานที่มีชื่อ เช่น sieve of Eratosthenes) โจทย์ชุดนี้เป็นโจทย์ฝึกทบทวนเรื่องพื้นฐาน เช่น เศษจากการหาร คณิตศาสตร์พื้นฐานและการประยุกต์ (เช่น logarithm) prefix sums และ XOR
@@ -12,7 +12,8 @@ A collection of practice problems from POSN Camp 1, 2025: each folder holds the 
 3. ดูไฟล์ `.cpp` เป็นตัวอย่างโค้ดเฉลย
 
 ## Problems
-| Folder | Title | My role | Topic | Subtasks (points) | Editorial |
+
+| Folder | Title | Topic | Subtasks (points) | Editorial |
 |---|---|---|---|---|
 | `aether` | The Aether | prefix sums, binary search, greedy | T <= 1000 (40), ทั้งหมด (60) | [editorial.md](aether/editorial.md) |
 | `doubling` | Doubling | doubling, เปรียบเทียบระยะห่าง | 1 subtask (100) | [editorial.md](doubling/editorial.md) |
@@ -26,8 +27,4 @@ A collection of practice problems from POSN Camp 1, 2025: each folder holds the 
 ## Notes
 - โจทย์ (ไฟล์ PDF) เขียนเป็นภาษาไทย
 - ไม่ได้เผยแพร่ชุดข้อมูลทดสอบ (test cases)
-- เฉลย (editorial) ร่างด้วยความช่วยเหลือจาก AI และผมเป็นผู้ตรวจทาน
-- หัวข้อ Notes ในเฉลยแต่ละข้อบันทึกจุดที่โจทย์ไม่ชัดเจนหรือขัดกันเอง
-
-## Terms used in the Thai text
-subtask = subtask, ข้อจำกัด = constraints, เวลาจำกัด = time limit, กรณีขอบ = edge case, ตัวเลขล้น = overflow, วิธีลองทุกกรณี = brute force, เศษจากการหาร = modulo, ขั้น = approximate number of steps
+- เฉลย (editorial) ร่างด้วยความช่วยเหลือจาก AI และผู้เขียนเป็นผู้ตรวจทาน
