@@ -1,0 +1,28 @@
+# Test data and generators (not published)
+input*.txt
+output*.txt
+*.in
+*.out
+*.ans
+gen.cpp
+gen*.cpp
+!genki*.cpp
+tests/
+testcases/
+data/
+
+# Old drafts
+doubling_editorial.txt
+
+# Build output
+*.exe
+*.o
+*.out.exe
+a.out
+
+# Editor and OS junk
+.vscode/
+.idea/
+desktop.ini
+Thumbs.db
+.DS_Store
